@@ -37,12 +37,16 @@ Open `http://<pi-host>:<port>` (default `8080`) and complete the FreshRSS first-
 
 ## Subscribe the curated feeds
 
-In FreshRSS, go to **Subscription management → Import/Export → OPML** and import `feeds/reading.opml`. Verify the four feeds appear and refresh:
+In FreshRSS, go to **Subscription management → Import/Export → OPML** and import `feeds/reading.opml`. Verify the feeds appear and refresh. The OPML is organized in folders:
 
-- Human Coders News — `https://news.humancoders.com/items/feed`
-- Evil Martians — `https://evilmartians.com/chronicles.atom`
-- The Pragmatic Engineer — `https://newsletter.pragmaticengineer.com/feed`
-- Simon Willison's Weblog — `https://simonwillison.net/atom/everything/`
+- **Reading** — Human Coders News, Evil Martians, The Pragmatic Engineer, Simon Willison's Weblog
+- **Tech** — Lobste.rs
+- **Systems** — Julia Evans, null program, Dan Luu, LWN
+- **Python** — Real Python
+- **Security** — Google Project Zero, Trail of Bits
+- **AI** — Hugging Face Blog, Latent Space
+- **Web** — Overreacted
+- **Hardware** — Jeff Geerling, Raspberry Pi News
 
 ## Remote and mobile access
 
